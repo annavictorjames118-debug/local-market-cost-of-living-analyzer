@@ -1,0 +1,55 @@
+statelabel,market_typ,count,mean,median,Commodity
+KANO,Bulk_and_discount stores,46,2500.7763975869566,2500.0,Local Rice
+KANO,City_market,445,3232.3836276247193,3214.285714,Local Rice
+KANO,Directly_from_Farmer,206,2378.869625529126,2500.0,Local Rice
+KANO,Local_village_market,513,2451.0795507738794,2500.0,Local Rice
+KANO,Neighborhood_shops_kiosk,1905,2737.7876000471915,2714.285714,Local Rice
+KANO,Open air_or_covered market,1498,2619.022278943258,2571.428571,Local Rice
+KANO,RoadSide_shops_street vendors,3660,2547.6394743380056,2500.0,Local Rice
+KANO,Specialized_stores,65,2638.9890109846156,2500.0,Local Rice
+KANO,Supermarket,112,2943.456632642857,3071.428571,Local Rice
+LAGOS,Bulk_and_discount stores,31,1776.931550032258,1829.268293,Local Rice
+LAGOS,City_market,47,1570.2377973191487,1585.365854,Local Rice
+LAGOS,Directly_from_Farmer,11,1682.3685928272726,1585.365854,Local Rice
+LAGOS,Local_village_market,161,1471.3575780453416,1400.0,Local Rice
+LAGOS,Neighborhood_shops_kiosk,2394,1573.3660194127401,1585.365854,Local Rice
+LAGOS,Open air_or_covered market,2138,1645.7581738482693,1585.365854,Local Rice
+LAGOS,RoadSide_shops_street vendors,1585,1626.0289639167822,1585.365854,Local Rice
+LAGOS,Specialized_stores,16,1452.3932926875,1481.7073169999999,Local Rice
+LAGOS,Supermarket,286,2120.1238529895104,1960.0,Local Rice
+KANO,Bulk_and_discount stores,47,2075.987842,2142.857143,White Beans
+KANO,City_market,447,2742.598274136465,2500.0,White Beans
+KANO,Directly_from_Farmer,221,1851.3510020828055,1785.714286,White Beans
+KANO,Local_village_market,512,2072.5111607617187,2142.857143,White Beans
+KANO,Neighborhood_shops_kiosk,1902,2222.620800191535,2142.857143,White Beans
+KANO,Open air_or_covered market,1627,2203.6537009596805,2142.857143,White Beans
+KANO,RoadSide_shops_street vendors,3711,2064.6972322211263,2071.428571,White Beans
+KANO,Specialized_stores,65,2212.4835165846152,2142.857143,White Beans
+KANO,Supermarket,112,2311.8622448839287,2285.714286,White Beans
+LAGOS,Bulk_and_discount stores,39,2170.3895465128203,2153.846154,White Beans
+LAGOS,City_market,45,2107.6068375111113,2000.0,White Beans
+LAGOS,Directly_from_Farmer,8,1999.999999875,1923.076923,White Beans
+LAGOS,Local_village_market,112,1888.6220809830356,1846.153846,White Beans
+LAGOS,Neighborhood_shops_kiosk,2501,1994.1051271388244,2000.0,White Beans
+LAGOS,Open air_or_covered market,2370,2020.7947331959915,2000.0,White Beans
+LAGOS,RoadSide_shops_street vendors,1725,2076.2393692361156,2000.0,White Beans
+LAGOS,Specialized_stores,19,1932.3481781578946,2000.0,White Beans
+LAGOS,Supermarket,166,2186.9936329578313,2200.0,White Beans
+KANO,Bulk_and_discount stores,47,1518.679193212766,1454.545455,Garri
+KANO,City_market,445,1794.3236537438202,1818.181818,Garri
+KANO,Directly_from_Farmer,174,1471.3479624195402,1454.545455,Garri
+KANO,Local_village_market,512,1491.4519075351564,1454.545455,Garri
+KANO,Neighborhood_shops_kiosk,1881,1615.3263391103137,1636.363636,Garri
+KANO,Open air_or_covered market,1618,1540.6895383359704,1545.454545,Garri
+KANO,RoadSide_shops_street vendors,3666,1609.05016958066,1636.363636,Garri
+KANO,Specialized_stores,63,1618.0705009365079,1545.454545,Garri
+KANO,Supermarket,86,1916.9435217127905,1928.571429,Garri
+LAGOS,Bulk_and_discount stores,40,1023.3353368025,857.1428571,Garri
+LAGOS,City_market,49,965.7421047285715,714.2857143,Garri
+LAGOS,Directly_from_Farmer,12,1415.7779889583333,1142.857143,Garri
+LAGOS,Local_village_market,170,1345.8705025335294,1333.333333,Garri
+LAGOS,Neighborhood_shops_kiosk,2580,878.5953425470154,857.1428571,Garri
+LAGOS,Open air_or_covered market,2404,848.0414906363976,853.6585366,Garri
+LAGOS,RoadSide_shops_street vendors,1806,914.3347592591915,853.6585366,Garri
+LAGOS,Specialized_stores,20,1226.4294412650002,1071.4285715,Garri
+LAGOS,Supermarket,180,1696.9074323888888,1625.0,Garri

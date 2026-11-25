@@ -1,0 +1,4 @@
+commodity,file,status,records,columns,invalid_dates,invalid_prices,nonpositive_prices,duplicates,earliest_date,latest_date,inspection_time
+Local Rice,level2_price_local_rice.csv,Successfully inspected,198630,25,0,0,0,0,2024-12-03 00:00:00,2025-06-29 00:00:00,2026-11-25T13:01:46+00:00
+White Beans,level2_price_white_beans.csv,Successfully inspected,202059,25,0,0,0,0,2024-12-03 00:00:00,2025-06-29 00:00:00,2026-11-25T13:01:48+00:00
+Garri,level2_price_garri.csv,Successfully inspected,202731,25,0,0,0,0,2024-12-03 00:00:00,2025-06-29 00:00:00,2026-11-25T13:01:50+00:00
